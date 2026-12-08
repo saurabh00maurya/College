@@ -1,0 +1,12 @@
+body{
+   background-color:aliceblue;
+}
+.nav-link:hover{
+    background-color: rgb(24, 7, 7);
+    color: orange !important;
+}
+.card-body:hover{
+    background-color: blue;
+    color:aqua;
+}
+#navbar li ul dropdown-menu
